@@ -1,0 +1,19 @@
+node_modules/
+.vercel
+.DS_Store
+
+# Local Claude Code config — its permission allowlist captures raw command
+# strings verbatim, which have included real bearer tokens and test
+# passwords from this session's manual testing. Never commit this.
+.claude/
+
+# Secrets — never commit real credentials
+.env
+.env.local
+*.env
+!*.env.example
+
+# Build output / caches
+frontend/dist/
+frontend/dev-dist/
+backend/uploads/
